@@ -9,21 +9,22 @@
 <br/>
 
 [![Release v2](https://img.shields.io/badge/Release-v2_(v2.0.0)-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2)
-[![Android APK](https://img.shields.io/badge/Android%20APK-v2%20(66.8MB)-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk)
-[![Web Platform](https://img.shields.io/badge/Web%20Portal%20%26%20PWA-Live%20App-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lets-code-together.onrender.com)
+[![Mobile APK](https://img.shields.io/badge/Mobile%20APK-v2%20(66.8MB)-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk)
+[![Web APK](https://img.shields.io/badge/Web%20App%20APK-v2%20(671KB)-0284c7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web-v2.apk)
+[![Web Platform](https://img.shields.io/badge/Web%20Portal-Live%20PWA-2563eb?style=for-the-badge&logo=render&logoColor=white)](https://lets-code-together.onrender.com)
 [![Showcase Page](https://img.shields.io/badge/Showcase%20Website-GitHub%20Pages-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
 [![React Native](https://img.shields.io/badge/Mobile-React%20Native%200.88%20%2F%20Expo%2058-2496ED?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
 [![Spring Boot](https://img.shields.io/badge/Backend-Spring%20Boot%203.5.14%20%2F%20Java%2017-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 
 <br/>
 
-**Learn · Code · Compile · Collaborate Live · Mock Interview · Build ATS Resumes — On Web PWA & Android**
+**Learn · Code · Compile · Collaborate Live · Mock Interview · Build ATS Resumes — On Mobile APK, Web APK & Browser**
 
 *A full-stack developer education and productivity ecosystem combining a sandboxed 9-language IDE, real-time WebSocket pair-programming rooms with voice & screen sharing, Gemini/Groq-powered Zetrox AI debugging and spoken mock interviews, interactive execution visualizers, a 32-template ATS resume studio, and an end-to-end Admin Control Center.*
 
 <br/>
 
-### 📲 [**Download Android APK v2 (66.8 MB)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) &nbsp;•&nbsp; 🌐 [**Launch Web App & PWA**](https://lets-code-together.onrender.com) &nbsp;•&nbsp; 🖥️ [**Open Showcase Website**](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
+### 📲 [**Mobile APK (`v2`, 66.8 MB)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) &nbsp;•&nbsp; 📱 [**Web App APK (`v2`, 671 KB)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web-v2.apk) &nbsp;•&nbsp; 🌐 [**Web Browser / PWA**](https://lets-code-together.onrender.com) &nbsp;•&nbsp; 🖥️ [**Showcase Website**](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
 
 </div>
 
@@ -33,9 +34,10 @@
 
 | Platform | Package / Entry | Version | Highlights |
 |---|---|---|---|
-| **Native Android App** | [`LetsCodeTogether-v2.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`) | **`v2.0.0`** *(versionCode 5)* | Expo SDK 58 · React Native 0.88.1 · Voice Mock Interview · Push-to-Talk Code Rooms · Offline/Cold-Start Wake Resilience |
-| **Web Portal & Installable PWA** | [`https://lets-code-together.onrender.com`](https://lets-code-together.onrender.com) | **`v2`** | Monaco IDE · Service Worker & PWA Installable on Desktop/Mobile Chrome · Admin Portal v2 · Live Code Rooms |
-| **Public Showcase Site** | [`deepakgowrishankar7.github.io/Lets-Code-Together-Showcase`](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/) | **`v2`** | Interactive overview, APK distribution, architecture specs & setup guide |
+| **Native Mobile App APK** | [`LetsCodeTogether-v2.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`) | **`v2.0.0`** *(com.deepak.codetogether)* | Expo SDK 58 · React Native 0.88.1 · Voice Mock Interview · Push-to-Talk Code Rooms · 45s Cloud Wake Resilience |
+| **Web Portal Android APK** | [`LetsCodeTogether-Web-v2.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web-v2.apk) (`671 KB`) | **`v2.0.0`** *(com.deepak.codetogether.web)* | Full Web Workbench & Monaco IDE packaged natively · Installs alongside Mobile APK · Voice Mic, PDF Upload/Download & Wake Recovery |
+| **Web Browser & Installable PWA** | [`https://lets-code-together.onrender.com`](https://lets-code-together.onrender.com) | **`v2`** | Desktop & Mobile Chrome/Edge · Service Worker (`sw.js`) + PWA install · Admin Portal v2 |
+| **Public Showcase Site** | [`deepakgowrishankar7.github.io/Lets-Code-Together-Showcase`](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/) | **`v2`** | Interactive overview, both APK installers, architecture specs & setup guide |
 
 ---
 
@@ -71,16 +73,21 @@
 
 ---
 
-## 📥 How to Install (`Android APK` & `Web PWA`)
+## 📥 How to Install (`Mobile APK`, `Web App APK` & `PWA`)
 
-### Android Native APK (`LetsCodeTogether-v2.apk`)
-1. Download [**`LetsCodeTogether-v2.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`).
-2. Tap the downloaded `.apk` file and allow **"Install unknown apps"** for your browser or file manager if prompted.
-3. Tap **Install** -> open **Let's Code Together** (`v2.0.0`), verify **Cloud Ready** in the top bar, and sign in!
+### 1. Native Mobile App (`LetsCodeTogether-v2.apk`, 66.8 MB)
+1. Download [**`LetsCodeTogether-v2.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk).
+2. Tap the `.apk` file and allow **"Install unknown apps"** for your browser or file manager if prompted.
+3. Tap **Install** -> open **Let's Code Together** (`com.deepak.codetogether`).
 
-### Install Web App as PWA (Chrome / Edge / Safari)
+### 2. Web Portal Wrapper App (`LetsCodeTogether-Web-v2.apk`, 671 KB)
+*Uses package ID `com.deepak.codetogether.web`, so you can install it side-by-side with the native mobile app without replacing it.*
+1. Download [**`LetsCodeTogether-Web-v2.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web-v2.apk).
+2. Tap **Install** -> launch **CodeTogether Web** to use the full desktop/Monaco web portal cleanly with persistent login, mic permissions, and PDF upload/download support.
+
+### 3. Install Web App as PWA (Chrome / Edge / Safari)
 1. Open [**`https://lets-code-together.onrender.com`**](https://lets-code-together.onrender.com).
-2. Click your browser's **Install App / Add to Home Screen** prompt (powered by `manifest.json` + service worker) to launch it standalone without browser tabs.
+2. Click your browser's **Install App / Add to Home Screen** prompt (`manifest.json` + service worker).
 
 ---
 
@@ -148,8 +155,9 @@
 
 ## 🔗 Project Links
 
-- 📲 **Download Android APK (`v2`):** [LetsCodeTogether-v2.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk)
-- 📦 **Universal Latest APK:** [LetsCodeTogether.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether.apk)
+- 📲 **Download Mobile APK (`v2`):** [LetsCodeTogether-v2.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`)
+- 📱 **Download Web App APK (`v2`):** [LetsCodeTogether-Web-v2.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web-v2.apk) (`671 KB`)
+- 📦 **Universal Latest Aliases:** [LetsCodeTogether.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether.apk) · [LetsCodeTogether-Web.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-Web.apk)
 - 🌐 **Live Web Portal (PWA):** [https://lets-code-together.onrender.com](https://lets-code-together.onrender.com)
 - 💻 **Showcase Landing Page:** [https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
 - 🏷️ **GitHub Releases (`v2`):** [Showcase Releases v2](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2)
