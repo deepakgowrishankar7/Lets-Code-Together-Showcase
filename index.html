@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Let's Code Together — All-in-One Learning, Coding & Mobile Platform</title>
-  <meta name="description" content="Official Showcase & APK Distribution for Let's Code Together. Modern Android Native Mobile App & Full-Stack Web Platform featuring In-App Compiler, Algorithm Visualizer, and ATS Resume Builder.">
+  <title>Let's Code Together v2 — Unified Web PWA, Collaborative Studio &amp; Android App</title>
+  <meta name="description" content="Official Showcase &amp; Distribution Portal for Let's Code Together v2 (v2.0.0). Download the Android Native APK or launch the Web Portal &amp; PWA featuring a 9-language IDE, Live Voice Code Rooms, Voice AI Mock Interviews, Interactive Visualizers, and ATS Resume Studio.">
   <link rel="icon" href="./assets/logo.png" type="image/png">
 
   <!-- Google Fonts & Tailwind -->
@@ -51,7 +51,7 @@
       border-color: #cbd5e1;
     }
     .text-gradient {
-      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #0284c7 100%);
+      background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 50%, #059669 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -70,7 +70,7 @@
   <!-- Background Ambient Glow -->
   <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
     <div class="absolute -top-32 -left-32 w-96 h-96 bg-blue-100/70 rounded-full blur-[100px]"></div>
-    <div class="absolute top-1/3 -right-32 w-96 h-96 bg-sky-100/70 rounded-full blur-[100px]"></div>
+    <div class="absolute top-1/3 -right-32 w-96 h-96 bg-emerald-100/60 rounded-full blur-[100px]"></div>
     <div class="absolute inset-0 grid-bg-light opacity-60"></div>
   </div>
 
@@ -81,80 +81,81 @@
         <img src="./assets/logo.png" alt="Let's Code Together Logo" class="w-10 h-10 object-contain rounded-xl shadow-sm">
         <div>
           <span class="text-xl font-extrabold tracking-tight text-slate-900">Let's Code Together</span>
-          <span class="ml-2 inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200">
-            v1.0.0 Live
+          <span class="ml-2 inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+            v2.0.0 Live
           </span>
         </div>
       </div>
 
       <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
-        <a href="#features" class="hover:text-primary-600 transition-colors">Features</a>
+        <a href="#platforms" class="hover:text-primary-600 transition-colors">Web &amp; Mobile</a>
+        <a href="#features" class="hover:text-primary-600 transition-colors">v2 Features</a>
         <a href="#installation" class="hover:text-primary-600 transition-colors">Install Guide</a>
         <a href="#tech-stack" class="hover:text-primary-600 transition-colors">Architecture</a>
-        <a href="#creator" class="hover:text-primary-600 transition-colors">About Creator</a>
+        <a href="#creator" class="hover:text-primary-600 transition-colors">Creator</a>
       </div>
 
       <div class="flex items-center space-x-3">
         <a href="https://lets-code-together.onrender.com" target="_blank" rel="noopener noreferrer"
            class="hidden sm:inline-flex items-center px-4 py-2 rounded-xl text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-all">
-          🌐 Web Demo
+          🌐 Web App / PWA
         </a>
-        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk"
+        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk"
            class="inline-flex items-center px-4 py-2 rounded-xl text-sm font-bold text-white bg-primary-600 hover:bg-primary-700 shadow-md shadow-primary-600/20 hover:scale-[1.02] active:scale-[0.98] transition-all">
           <svg class="w-4 h-4 mr-2 fill-current" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-.9994.9993-.9994.552 0 1.0002.4477 1.0002.9994 0 .5517-.4482 1.0003-1.0002 1.0003m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-.9994.9993-.9994.552 0 1.0002.4477 1.0002.9994 0 .5517-.4482 1.0003-1.0002 1.0003m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5837 8.4116 13.8566 8 12 8c-1.8566 0-3.5837.4116-5.1368 1.1507L4.8409 5.6477a.416.416 0 00-.5676-.1521.416.416 0 00-.1521.5676l1.9973 3.4592C2.6889 11.2338 0 15.228 0 19.8225h24c0-4.5945-2.6889-8.5887-6.1185-10.5011"/></svg>
-          Download APK
+          Download v2 APK
         </a>
       </div>
     </div>
   </nav>
 
   <!-- Hero Section -->
-  <section class="relative z-10 pt-14 pb-20 lg:pt-24 lg:pb-28 text-center">
+  <section class="relative z-10 pt-14 pb-20 lg:pt-24 lg:pb-24 text-center">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <!-- Top Pill -->
-      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200 text-xs sm:text-sm text-blue-800 mb-8 font-semibold shadow-sm">
-        <span class="flex h-2 w-2 rounded-full bg-primary-600 animate-ping"></span>
-        <span>Android Production Release v1.0.0 Now Live</span>
-        <span class="text-blue-400">|</span>
-        <span class="text-primary-700">Universal Native APK</span>
+      <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-800 mb-8 font-semibold shadow-sm">
+        <span class="flex h-2 w-2 rounded-full bg-emerald-600 animate-ping"></span>
+        <span>v2 (v2.0.0) Production Release Live</span>
+        <span class="text-emerald-400">|</span>
+        <span class="text-primary-700">Android APK &amp; Web PWA</span>
       </div>
 
       <!-- Main Headline -->
       <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 leading-tight">
-        Code. Learn. Visualize. <br/>
-        <span class="text-gradient">Now on Mobile & Web.</span>
+        Code. Collaborate. Interview. <br/>
+        <span class="text-gradient">Now on Mobile v2 &amp; Web.</span>
       </h1>
 
       <p class="mt-6 text-lg sm:text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-        <strong>Let's Code Together</strong> is a unified developer learning ecosystem. Practice coding in 8+ languages, trace algorithms line-by-line, utilize an in-compiler AI auto-debugger, and build ATS resumes — on web or native Android.
+        <strong>Let's Code Together</strong> is a unified full-stack engineering platform. Compile across 9 languages, pair-program in live Voice &amp; Screen-Sharing Code Rooms, practice Voice AI Mock Interviews, trace algorithms visually, and build ATS resumes — natively on Android or in your browser.
       </p>
 
       <!-- CTA Buttons -->
       <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
         <!-- Direct APK Download Button -->
-        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk"
+        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk"
            class="w-full sm:w-auto px-8 py-4 rounded-2xl text-base font-bold text-white bg-primary-600 hover:bg-primary-700 shadow-xl shadow-primary-600/25 hover:scale-[1.02] active:scale-[0.98] transition-all flex items-center justify-center space-x-3">
           <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-.9994.9993-.9994.552 0 1.0002.4477 1.0002.9994 0 .5517-.4482 1.0003-1.0002 1.0003m-11.046 0c-.5511 0-.9993-.4486-.9993-1.0003 0-.5517.4482-.9994.9993-.9994.552 0 1.0002.4477 1.0002.9994 0 .5517-.4482 1.0003-1.0002 1.0003m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5837 8.4116 13.8566 8 12 8c-1.8566 0-3.5837.4116-5.1368 1.1507L4.8409 5.6477a.416.416 0 00-.5676-.1521.416.416 0 00-.1521.5676l1.9973 3.4592C2.6889 11.2338 0 15.228 0 19.8225h24c0-4.5945-2.6889-8.5887-6.1185-10.5011"/></svg>
           <div class="text-left">
-            <div class="text-xs uppercase tracking-wider text-blue-100 font-semibold">Direct APK Download</div>
-            <div class="text-base font-extrabold leading-none mt-0.5">LetsCodeTogether-v1.0.0.apk</div>
+            <div class="text-xs uppercase tracking-wider text-blue-100 font-semibold">Mobile Native APK (v2)</div>
+            <div class="text-base font-extrabold leading-none mt-0.5">LetsCodeTogether-v2.apk</div>
           </div>
-          <span class="ml-2 px-2 py-1 rounded bg-primary-700/80 text-xs font-mono font-semibold">67.1 MB</span>
+          <span class="ml-2 px-2 py-1 rounded bg-primary-700/80 text-xs font-mono font-semibold">66.8 MB</span>
         </a>
 
-        <!-- Live Web Portal -->
+        <!-- Live Web Portal (PWA) -->
         <a href="https://lets-code-together.onrender.com" target="_blank" rel="noopener noreferrer"
            class="w-full sm:w-auto px-7 py-4 rounded-2xl text-base font-bold text-slate-800 bg-white border border-slate-300 hover:bg-slate-50 hover:border-slate-400 shadow-sm transition-all flex items-center justify-center space-x-2">
-          <span>🌐 Launch Web Portal</span>
+          <span>🌐 Open Web App &amp; PWA</span>
           <svg class="w-4 h-4 ml-1 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
         </a>
 
         <!-- GitHub Showcase -->
-        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase" target="_blank" rel="noopener noreferrer"
+        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2" target="_blank" rel="noopener noreferrer"
            class="w-full sm:w-auto px-6 py-4 rounded-2xl text-base font-semibold text-slate-700 bg-white border border-slate-300 hover:bg-slate-50 transition-all flex items-center justify-center space-x-2">
           <svg class="w-5 h-5 fill-current text-slate-800" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          <span>Star on GitHub</span>
+          <span>Release v2 Assets</span>
         </a>
       </div>
 
@@ -162,104 +163,144 @@
       <div class="mt-14 max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 rounded-2xl bg-white border border-slate-200 shadow-sm">
         <div class="p-2 text-center border-r border-slate-100 last:border-r-0">
           <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Release Version</div>
-          <div class="text-lg font-extrabold text-slate-900 mt-1">v1.0.0 Production</div>
+          <div class="text-lg font-extrabold text-slate-900 mt-1">v2 (2.0.0)</div>
         </div>
         <div class="p-2 text-center border-r border-slate-100 last:border-r-0">
-          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Package Size</div>
-          <div class="text-lg font-extrabold text-primary-600 mt-1">67.12 MB</div>
+          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Android APK Size</div>
+          <div class="text-lg font-extrabold text-primary-600 mt-1">66.8 MB</div>
         </div>
         <div class="p-2 text-center border-r border-slate-100 last:border-r-0">
-          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Compatibility</div>
-          <div class="text-lg font-extrabold text-emerald-600 mt-1">Android 8.0+</div>
+          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Mobile Runtime</div>
+          <div class="text-lg font-extrabold text-emerald-600 mt-1">Expo SDK 58</div>
         </div>
         <div class="p-2 text-center">
-          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Architecture</div>
-          <div class="text-lg font-extrabold text-indigo-600 mt-1">Universal ARM/x86</div>
+          <div class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Verification</div>
+          <div class="text-lg font-extrabold text-indigo-600 mt-1">99 Tests Passing</div>
         </div>
       </div>
 
     </div>
   </section>
 
-  <!-- Feature Highlights (Clean Vector Cards, No Screenshots) -->
+  <!-- Web App & Mobile App Distribution Cards -->
+  <section id="platforms" class="relative z-10 py-14 bg-white border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-primary-600">Cross-Platform v2</span>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Choose How You Code</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="card-clean p-8 rounded-2xl border-l-4 border-l-primary-600">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-blue-50 text-primary-700 border border-blue-200">Native Android APK</span>
+            <span class="text-xs font-mono font-bold text-slate-500">v2.0.0 • build 5</span>
+          </div>
+          <h3 class="text-2xl font-extrabold text-slate-900 mb-2">Let's Code Together Mobile</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            Native React Native 0.88 &amp; Expo SDK 58 app featuring 4-tab Collaborative Code Rooms (Voice Lounge + Push-to-Talk + Screen Share), Voice AI Mock Interviews, wake-resilient Cloud API diagnostics, and full Admin Portal v2 controls.
+          </p>
+          <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk"
+             class="inline-flex items-center px-5 py-3 rounded-xl text-sm font-bold text-white bg-primary-600 hover:bg-primary-700 transition-all">
+            Download LetsCodeTogether-v2.apk (66.8 MB) →
+          </a>
+        </div>
+
+        <div class="card-clean p-8 rounded-2xl border-l-4 border-l-emerald-600">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">Web Workbench &amp; PWA</span>
+            <span class="text-xs font-mono font-bold text-slate-500">Desktop &amp; Mobile Browser</span>
+          </div>
+          <h3 class="text-2xl font-extrabold text-slate-900 mb-2">Let's Code Together Web Portal</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-5">
+            Full desktop workbench backed by Monaco Editor, WebSocket collaborative coding, live Admin Portal (`/admin`), interactive visualizers, and installable Progressive Web App (`manifest.json` + service worker) support for one-tap install on Chrome or Edge.
+          </p>
+          <a href="https://lets-code-together.onrender.com" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center px-5 py-3 rounded-xl text-sm font-bold text-slate-800 bg-slate-100 hover:bg-slate-200 border border-slate-300 transition-all">
+            Launch Web Portal / Install PWA ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature Highlights -->
   <section id="features" class="relative z-10 py-20 bg-slate-100/70 border-y border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-16">
         <span class="text-xs font-bold uppercase tracking-widest text-primary-600">Platform Capabilities</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">
-          Everything You Need to Master Software Engineering
+          Everything You Need to Learn, Code &amp; Ship
         </h2>
         <p class="text-slate-600 mt-3 text-base">
-          From hands-on compilation to deep algorithmic visualization, every module is designed for zero-friction learning.
+          Unified mobile studio and web workbench engineered with production cloud resilience and real-time collaboration.
         </p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        
-        <!-- Feature 1 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-primary-600 text-2xl font-bold mb-5">
-            ⚡
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">8-Language Mobile IDE</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Write, compile, and run Python 3, Java 21, C++, JavaScript, Go, Ruby, and PHP on mobile or desktop with real-time stdout, stderr, and runtime metrics.
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-blue-50 border border-blue-200 flex items-center justify-center text-primary-600 text-xl font-bold mb-4">⚡</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">9-Language Compiler</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Execute Python 3, Java 17, C++, C, Node.js, Go, Ruby, PHP, and SQLite with custom stdin, runtime telemetry, and mobile coding toolbar.
           </p>
         </div>
 
-        <!-- Feature 2 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 text-2xl font-bold mb-5">
-            🤖
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">In-Console AI Auto-Debugger</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            When syntax or runtime errors occur, the auto-debugger provides precise diagnostics inside the output console and animates code repairs character-by-character.
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 text-xl font-bold mb-4">👥</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">4-Tab Code Rooms</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Real-time WebSocket multi-file sync, Room Chat, Voice Lounge (PTT clips + host mute/deafen), Screen Sharing, and host moderation.
           </p>
         </div>
 
-        <!-- Feature 3 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600 text-2xl font-bold mb-5">
-            🌳
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">Interactive 3D Visualizer</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Step forward and backward through sorting algorithms, recursion trees, and pointer movements with synchronized variable state tracking and memory inspection.
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 text-xl font-bold mb-4">🎙️</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Voice AI Interviews</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            12 engineering tracks + searchable topics with spoken voice answer capture, Gemini/Groq transcription, and detailed technical scorecards.
           </p>
         </div>
 
-        <!-- Feature 4 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 text-2xl font-bold mb-5">
-            📚
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">Curated Course Catalog</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Topic-by-topic curriculum covering Core Java, Python, SQL, and DSA with interview questions bank, audio companion, and downloadable study materials.
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-sky-50 border border-sky-200 flex items-center justify-center text-sky-600 text-xl font-bold mb-4">🤖</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Zetrox AI Auto-Fix</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Diagnoses compile errors line-by-line, streams optimal fixes into your editor, and explains time/space complexity cleanly.
           </p>
         </div>
 
-        <!-- Feature 5 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-600 text-2xl font-bold mb-5">
-            📄
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">ATS Resume Studio</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Generate high-converting, ATS-compliant technical resumes. Custom-tailor education, skills, projects, and certifications with dynamic formatting.
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-indigo-50 border border-indigo-200 flex items-center justify-center text-indigo-600 text-xl font-bold mb-4">🌳</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Visualizers &amp; DSA</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Line-by-line PythonTutor execution traces, 27+ algorithm animations, DSA problem solver, study PDFs, and verified track certificates.
           </p>
         </div>
 
-        <!-- Feature 6 -->
-        <div class="card-clean p-7 rounded-2xl transition-all">
-          <div class="w-12 h-12 rounded-xl bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 text-2xl font-bold mb-5">
-            💬
-          </div>
-          <h3 class="text-xl font-bold text-slate-900 mb-2">Live Chat & Study Rooms</h3>
-          <p class="text-slate-600 text-sm leading-relaxed">
-            Connect in real-time with peer learners in public rooms or 1-on-1 direct messages to debug code, discuss solutions, and track daily streaks.
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-purple-50 border border-purple-200 flex items-center justify-center text-purple-600 text-xl font-bold mb-4">📄</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">ATS Resume Studio</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            32 ATS-ready resume templates with PDF text parsing, job-description match analysis, one-page fitting, and saved cloud snapshots.
+          </p>
+        </div>
+
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-teal-50 border border-teal-200 flex items-center justify-center text-teal-600 text-xl font-bold mb-4">💬</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Campus Messenger</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Public Campus Lounge and direct 1-on-1 messaging with online presence heartbeats, read receipts, and bidirectional user blocking.
+          </p>
+        </div>
+
+        <div class="card-clean p-6 rounded-2xl transition-all">
+          <div class="w-11 h-11 rounded-xl bg-rose-50 border border-rose-200 flex items-center justify-center text-rose-600 text-xl font-bold mb-4">🛡️</div>
+          <h3 class="text-lg font-bold text-slate-900 mb-2">Admin Portal v2</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">
+            Telemetry dashboard, user inspector &amp; CRUD controls, course PDF uploads, notification broadcasts, bulk email campaigns, and audit logs.
           </p>
         </div>
 
@@ -271,20 +312,20 @@
   <!-- Installation Guide -->
   <section id="installation" class="relative z-10 py-20">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center mb-12">
         <span class="text-xs font-bold uppercase tracking-widest text-primary-600">Quick Setup</span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">How to Install on Android</h2>
-        <p class="text-slate-600 text-sm mt-2">Get up and running in less than 60 seconds</p>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">How to Install &amp; Launch v2</h2>
+        <p class="text-slate-600 text-sm mt-2">Android APK (direct install) or Web App PWA — ready in under 60 seconds</p>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-5">
+
         <div class="card-clean p-6 rounded-2xl border-t-4 border-t-primary-600">
           <div class="text-3xl font-black text-primary-600 mb-2">01</div>
-          <h3 class="text-base font-bold text-slate-900 mb-1">Download APK</h3>
+          <h3 class="text-base font-bold text-slate-900 mb-1">Download v2 APK</h3>
           <p class="text-xs text-slate-600 leading-relaxed">
-            Click the <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk" class="text-primary-600 underline font-semibold">direct download link</a> to save <code class="bg-slate-100 text-primary-700 px-1 py-0.5 rounded font-mono text-[11px]">LetsCodeTogether-v1.0.0.apk</code> (67.12 MB).
+            Tap <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk" class="text-primary-600 underline font-semibold">direct download</a> to save <code class="bg-slate-100 text-primary-700 px-1 py-0.5 rounded font-mono text-[11px]">LetsCodeTogether-v2.apk</code> (66.8 MB).
           </p>
         </div>
 
@@ -292,15 +333,23 @@
           <div class="text-3xl font-black text-sky-500 mb-2">02</div>
           <h3 class="text-base font-bold text-slate-900 mb-1">Allow Unknown Apps</h3>
           <p class="text-xs text-slate-600 leading-relaxed">
-            When opening the APK, tap <strong>Settings</strong> if prompted and toggle <em>"Allow from this source"</em> for your browser or file manager.
+            When opening the APK, tap <strong>Settings</strong> if prompted and enable <em>"Allow from this source"</em> for your browser or file manager.
           </p>
         </div>
 
         <div class="card-clean p-6 rounded-2xl border-t-4 border-t-emerald-500">
           <div class="text-3xl font-black text-emerald-500 mb-2">03</div>
-          <h3 class="text-base font-bold text-slate-900 mb-1">Install & Code</h3>
+          <h3 class="text-base font-bold text-slate-900 mb-1">Install &amp; Sign In</h3>
           <p class="text-xs text-slate-600 leading-relaxed">
-            Tap <strong>Install</strong>. Once completed, tap <strong>Open</strong> to start coding, learning courses, and building your tech resume.
+            Tap <strong>Install</strong> &amp; open the app. On first load, wait up to ~30s if the cloud server is waking up, then code across all 9 languages.
+          </p>
+        </div>
+
+        <div class="card-clean p-6 rounded-2xl border-t-4 border-t-indigo-500">
+          <div class="text-3xl font-black text-indigo-500 mb-2">WEB</div>
+          <h3 class="text-base font-bold text-slate-900 mb-1">Or Install Web PWA</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">
+            Visit <a href="https://lets-code-together.onrender.com" target="_blank" rel="noopener noreferrer" class="text-indigo-600 underline font-semibold">Web Portal</a> in Chrome/Edge and select <strong>Install App / Add to Home Screen</strong>.
           </p>
         </div>
 
@@ -312,55 +361,55 @@
   <!-- Technical Architecture -->
   <section id="tech-stack" class="relative z-10 py-16 bg-slate-100/70 border-t border-slate-200">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-xs font-bold uppercase tracking-widest text-primary-600">System Architecture</span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Enterprise-Grade Full-Stack Engine</h2>
+        <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Production Full-Stack Engine</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-        
+
         <div class="card-clean p-6 rounded-2xl">
           <div class="text-primary-600 font-bold text-xs uppercase tracking-wider mb-2">Mobile Client</div>
-          <div class="text-lg font-bold text-slate-900">React Native & Expo</div>
+          <div class="text-lg font-bold text-slate-900">React Native 0.88 &amp; Expo</div>
           <ul class="text-xs text-slate-600 mt-3 space-y-1.5">
-            <li>• Expo SDK 52 + Native CLI</li>
-            <li>• Lucide Vector Icons</li>
-            <li>• In-App Toast & Audio Reader</li>
-            <li>• Light / Dark System Support</li>
+            <li>• Expo SDK 58 + Hermes Bytecode</li>
+            <li>• Wake-Aware 45s Cloud Client</li>
+            <li>• Expo Audio &amp; Speech Pipeline</li>
+            <li>• Adaptive Dark &amp; Light Themes</li>
           </ul>
         </div>
 
         <div class="card-clean p-6 rounded-2xl">
           <div class="text-sky-600 font-bold text-xs uppercase tracking-wider mb-2">Backend Engine</div>
-          <div class="text-lg font-bold text-slate-900">Spring Boot 3.5 & Java 25</div>
+          <div class="text-lg font-bold text-slate-900">Spring Boot 3.5 &amp; Java 17</div>
           <ul class="text-xs text-slate-600 mt-3 space-y-1.5">
-            <li>• Java 25 High-Throughput Runtime</li>
-            <li>• Spring Security 6 with Stateless JWT</li>
-            <li>• Spring Data JPA & Hibernate 6</li>
-            <li>• WebSocket Stomp Broker</li>
+            <li>• Spring Security 6 + Stateless JWT</li>
+            <li>• WebSockets (`/ws/room`, `/ws/terminal`)</li>
+            <li>• Gemini AI + Groq LLM Fallback</li>
+            <li>• 99 Automated E2E &amp; Security Tests</li>
           </ul>
         </div>
 
         <div class="card-clean p-6 rounded-2xl">
-          <div class="text-emerald-600 font-bold text-xs uppercase tracking-wider mb-2">Data & Storage</div>
-          <div class="text-lg font-bold text-slate-900">MySQL 8.0 & Cloud Cache</div>
+          <div class="text-emerald-600 font-bold text-xs uppercase tracking-wider mb-2">Data &amp; Persistence</div>
+          <div class="text-lg font-bold text-slate-900">MySQL 8.0 / TiDB</div>
           <ul class="text-xs text-slate-600 mt-3 space-y-1.5">
-            <li>• Normalized Relational Schema</li>
-            <li>• User Progress & Quiz Scores</li>
-            <li>• Dynamic Course Registry</li>
-            <li>• Resume Snapshot Persistence</li>
+            <li>• 21+ Spring Data JPA Repositories</li>
+            <li>• HikariCP Serverless Pool Config</li>
+            <li>• Resumes, PDFs, Quotas &amp; Streaks</li>
+            <li>• Immutable Admin Audit Logs</li>
           </ul>
         </div>
 
         <div class="card-clean p-6 rounded-2xl">
-          <div class="text-indigo-600 font-bold text-xs uppercase tracking-wider mb-2">DevOps & CI/CD</div>
-          <div class="text-lg font-bold text-slate-900">Docker & GitHub Actions</div>
+          <div class="text-indigo-600 font-bold text-xs uppercase tracking-wider mb-2">DevOps &amp; CI/CD</div>
+          <div class="text-lg font-bold text-slate-900">Docker &amp; GitHub Actions</div>
           <ul class="text-xs text-slate-600 mt-3 space-y-1.5">
-            <li>• Automated Android Native Build</li>
-            <li>• Automated Release Tagging & CDN</li>
-            <li>• Live Deployment on Render Cloud</li>
-            <li>• Ephemeral Code Sandbox Pool</li>
+            <li>• 512 MB-Tuned JVM Container</li>
+            <li>• Automated Gradle Release Builds</li>
+            <li>• TypeScript &amp; Static JS Checks</li>
+            <li>• Ephemeral 9-Language Sandboxes</li>
           </ul>
         </div>
 
@@ -369,21 +418,21 @@
     </div>
   </section>
 
-  <!-- Creator & Lead Architect Section (Matches Image 1 Exactly) -->
+  <!-- Creator & Lead Architect Section -->
   <section id="creator" class="relative z-10 py-24 bg-white border-t border-slate-200">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <!-- Section Header -->
       <div class="text-center mb-14">
-        <span class="text-xs font-bold uppercase tracking-widest text-primary-600">ARCHITECT & ENGINEERING LEAD</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">About the Creator & Architect</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-primary-600">ARCHITECT &amp; ENGINEERING LEAD</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-2">About the Creator &amp; Architect</h2>
         <p class="text-slate-600 mt-2 text-base">The story, mission, and first-principles engineering vision behind Let's Code Together.</p>
       </div>
 
       <!-- Main Creator Showcase Card -->
       <div class="bg-white rounded-3xl border border-slate-200 shadow-xl p-8 sm:p-10 lg:p-12">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          
+
           <!-- Left Column: Creator Profile (col-span-4) -->
           <div class="lg:col-span-4 flex flex-col items-center text-center">
             <div class="w-48 h-56 sm:w-52 sm:h-64 rounded-2xl overflow-hidden shadow-lg border-2 border-slate-100 bg-slate-100 mb-5">
@@ -393,9 +442,9 @@
             <h3 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">
               Deepak Gowri Shankar Enduri
             </h3>
-            
+
             <div class="mt-1 text-xs font-bold tracking-wider text-primary-600 uppercase">
-              CREATOR & LEAD ARCHITECT
+              CREATOR &amp; LEAD ARCHITECT
             </div>
 
             <div class="mt-2.5 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
@@ -431,49 +480,45 @@
             </h3>
 
             <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-              During my engineering journey in <strong>Computer Science & Engineering (CSE)</strong>, I noticed a fundamental flaw with many modern coding learning platforms: they are either bloated enterprise suites with overwhelming complexity or fragile, disconnected tools where students constantly juggle between separate editors, terminal windows, video tutorials, and AI helpers.
+              During my engineering journey in <strong>Computer Science &amp; Engineering (CSE)</strong>, I noticed a fundamental flaw with many modern coding learning platforms: they are either bloated enterprise suites with overwhelming complexity or fragile, disconnected tools where students constantly juggle between separate editors, terminal windows, video tutorials, and AI helpers.
             </p>
 
             <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
-              I engineered <strong>Let's Code Together</strong> to deliver a unified, zero-friction developer learning ecosystem. Every component — from the multi-threaded code compilation pipeline and Monaco editor integration to the interactive 3D visualizers, live collaborative code rooms, and the autonomous Zetrox AI Mentor — was custom-designed for seamless interactive learning, real-time collaboration, and developer confidence.
+              I engineered <strong>Let's Code Together</strong> to deliver a unified, zero-friction developer learning ecosystem. Every component — from the sandboxed 9-language compilation pipeline and Monaco workbench to collaborative Voice Code Rooms, spoken AI mock interviews, visualizers, and the ATS resume studio — was custom-built for seamless learning and engineering confidence.
             </p>
 
-            <!-- 2x2 Feature Architecture Grid (Matches Image 1) -->
+            <!-- 2x2 Feature Architecture Grid -->
             <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
-              
-              <!-- Card 1 -->
+
               <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
                 <div class="text-2xl mb-2">⚡</div>
-                <h4 class="text-base font-bold text-slate-900">Java 21 & Spring Boot 3 Engine</h4>
+                <h4 class="text-base font-bold text-slate-900">Java 17 &amp; Spring Boot 3.5 Engine</h4>
                 <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                  High-throughput asynchronous backend architecture powering multi-language code compilation, WebSocket collaboration rooms, and RESTful developer APIs.
+                  Resilient REST &amp; WebSocket backend powering multi-language execution, collaborative coding rooms, Admin Portal v2, and JWT security.
                 </p>
               </div>
 
-              <!-- Card 2 -->
               <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
                 <div class="text-2xl mb-2">🛡️</div>
-                <h4 class="text-base font-bold text-slate-900">Strict Sandboxed Execution</h4>
+                <h4 class="text-base font-bold text-slate-900">Sandboxed 9-Language Execution</h4>
                 <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                  Ephemeral container execution for Python, Java, C++, and SQL with standard input simulation and zero cross-tenant interference.
+                  Isolated execution for Python, Java, C++, C, Node.js, Go, Ruby, PHP, and SQLite with custom stdin, timeout guards, and static validation.
                 </p>
               </div>
 
-              <!-- Card 3 -->
               <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
                 <div class="text-2xl mb-2">🤖</div>
-                <h4 class="text-base font-bold text-slate-900">Zetrox AI Autonomous Agent</h4>
+                <h4 class="text-base font-bold text-slate-900">Zetrox AI &amp; Voice Interviews</h4>
                 <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                  Socratic AI debugger and pair-programming assistant powered by Gemini 2.5 Flash, providing root-cause diagnosis and 1-click code auto-correction.
+                  Multi-key Gemini + Groq AI pair programmer and voice-enabled technical mock interviewer supporting spoken responses and instant scoring.
                 </p>
               </div>
 
-              <!-- Card 4 -->
               <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200">
                 <div class="text-2xl mb-2">🌳</div>
-                <h4 class="text-base font-bold text-slate-900">Interactive 3D Visualizer Engine</h4>
+                <h4 class="text-base font-bold text-slate-900">Visualizers, Tracks &amp; Resume Studio</h4>
                 <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                  Real-time visual tracing for Data Structures & Algorithms, allowing learners to step through recursion, sorting passes, and tree traversals visually.
+                  Step-by-step PythonTutor traces, 27+ algorithm animations, structured courses with PDF textbooks, and a 32-template ATS resume optimizer.
                 </p>
               </div>
 
@@ -487,20 +532,20 @@
     </div>
   </section>
 
-  <!-- Footer (No Love Symbol, Webpage Logo Included) -->
+  <!-- Footer -->
   <footer class="relative z-10 py-10 bg-slate-900 text-slate-400 text-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center space-x-3">
         <img src="./assets/logo.png" alt="Logo" class="w-8 h-8 object-contain rounded-lg">
-        <span class="text-white font-bold">Let's Code Together</span>
+        <span class="text-white font-bold">Let's Code Together v2</span>
       </div>
       <div class="text-xs text-slate-400">
-        Developed & Architected by <a href="https://github.com/deepakgowrishankar7" class="text-slate-200 hover:text-white font-semibold underline">Deepak Gowri Shankar Enduri</a>
+        Developed &amp; Architected by <a href="https://github.com/deepakgowrishankar7" class="text-slate-200 hover:text-white font-semibold underline">Deepak Gowri Shankar Enduri</a>
       </div>
       <div class="flex items-center space-x-6 text-xs">
         <a href="https://lets-code-together.onrender.com" class="hover:text-white transition-colors">Web Portal</a>
         <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase" class="hover:text-white transition-colors">GitHub Showcase</a>
-        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v1.0.0" class="hover:text-white transition-colors">Releases</a>
+        <a href="https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2" class="hover:text-white transition-colors">Releases v2</a>
       </div>
     </div>
   </footer>

@@ -2,103 +2,112 @@
 
 <img src="./assets/logo.png" alt="Let's Code Together Logo" width="110"/>
 
-# 🚀 Let's Code Together
+# 🚀 Let's Code Together — `v2` (`v2.0.0`)
 
-### *The All-in-One Interactive Coding, Learning & Mobile Ecosystem*
-
-<br/>
-
-[![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0%20Production-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v1.0.0)
-[![Android APK](https://img.shields.io/badge/Android%20APK-Download%20(67.1MB)-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk)
-[![Web Platform](https://img.shields.io/badge/Web%20Portal-Live%20Demo-2563eb?style=for-the-badge&logo=render&logoColor=white)](https://lets-code-together.onrender.com)
-[![React Native](https://img.shields.io/badge/Mobile-React%20Native%20%2F%20Expo-2496ED?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
-[![Spring Boot](https://img.shields.io/badge/Backend-Spring%20Boot%203.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+### *The Unified Engineering Workbench, Collaborative Code Studio & Native Android App*
 
 <br/>
 
-**Learn · Code · Compile · Visualize · Communicate — On Web & Android**
-
-*A unified, full-stack educational and development platform combining the interactive learning of LeetCode, the multi-language execution of an online IDE, the execution tracing of a code visualizer, and an ATS resume studio — accessible on desktop and native Android.*
+[![Release v2](https://img.shields.io/badge/Release-v2_(v2.0.0)-06b6d4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2)
+[![Android APK](https://img.shields.io/badge/Android%20APK-v2%20(66.8MB)-10b981?style=for-the-badge&logo=android&logoColor=white)](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk)
+[![Web Platform](https://img.shields.io/badge/Web%20Portal%20%26%20PWA-Live%20App-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lets-code-together.onrender.com)
+[![Showcase Page](https://img.shields.io/badge/Showcase%20Website-GitHub%20Pages-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
+[![React Native](https://img.shields.io/badge/Mobile-React%20Native%200.88%20%2F%20Expo%2058-2496ED?style=for-the-badge&logo=react&logoColor=white)](https://reactnative.dev)
+[![Spring Boot](https://img.shields.io/badge/Backend-Spring%20Boot%203.5.14%20%2F%20Java%2017-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 
 <br/>
 
-### 📲 [**Download Android APK v1.0.0 (Direct CDN)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) &nbsp;•&nbsp; 🌐 [**Try Live Web Demo**](https://lets-code-together.onrender.com) &nbsp;•&nbsp; 📄 [**Open Showcase Webpage**](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
+**Learn · Code · Compile · Collaborate Live · Mock Interview · Build ATS Resumes — On Web PWA & Android**
+
+*A full-stack developer education and productivity ecosystem combining a sandboxed 9-language IDE, real-time WebSocket pair-programming rooms with voice & screen sharing, Gemini/Groq-powered Zetrox AI debugging and spoken mock interviews, interactive execution visualizers, a 32-template ATS resume studio, and an end-to-end Admin Control Center.*
 
 <br/>
 
----
+### 📲 [**Download Android APK v2 (66.8 MB)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) &nbsp;•&nbsp; 🌐 [**Launch Web App & PWA**](https://lets-code-together.onrender.com) &nbsp;•&nbsp; 🖥️ [**Open Showcase Website**](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
 
 </div>
 
-## 🎯 What is Let's Code Together?
+---
 
-**Let's Code Together** is a full-stack educational and compilation ecosystem engineered to deliver a unified, zero-friction developer learning environment. It brings together multi-language cloud compilation, real-time algorithm visual tracing, structured computer science curricula, ATS resume generation, and collaborative study rooms into one cohesive platform.
+## 📦 Platforms & Downloads (`v2` Production)
+
+| Platform | Package / Entry | Version | Highlights |
+|---|---|---|---|
+| **Native Android App** | [`LetsCodeTogether-v2.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`) | **`v2.0.0`** *(versionCode 5)* | Expo SDK 58 · React Native 0.88.1 · Voice Mock Interview · Push-to-Talk Code Rooms · Offline/Cold-Start Wake Resilience |
+| **Web Portal & Installable PWA** | [`https://lets-code-together.onrender.com`](https://lets-code-together.onrender.com) | **`v2`** | Monaco IDE · Service Worker & PWA Installable on Desktop/Mobile Chrome · Admin Portal v2 · Live Code Rooms |
+| **Public Showcase Site** | [`deepakgowrishankar7.github.io/Lets-Code-Together-Showcase`](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/) | **`v2`** | Interactive overview, APK distribution, architecture specs & setup guide |
+
+---
+
+## ✨ What's New in `v2`
+
+- **Cloud Production & Cold-Start Resilience:** Wake-aware connection checker (up to `45s` sleep wake-up tolerance with live `"Waking Cloud..."` status), clean suspension/gateway error messages, clean end-user UI, and JVM 512 MB container memory tuning (`-XX:MaxRAMPercentage=55.0`).
+- **4-Tab Collaborative Code Rooms Studio:** Real-time WebSocket file/editor sync, **Room Chat**, **Voice Lounge** (mic state, Push-to-Talk clips, deafen, host mute/unmute), **Screen Sharing** (desktop viewer & live Mobile IDE broadcaster), and **Host Moderation**.
+- **AI Mock Interview + Voice Input:** 12 engineering tracks plus searchable custom topics, spoken voice answer recording & transcription via Gemini/Groq, adaptive follow-ups, and verified scorecards.
+- **Admin Control Center v2:** Live overview telemetry, paginated user directory with create/edit/inspect/block/password-reset actions, course PDF uploads & waitlists, broadcast notifications, async bulk email campaigns, and audit logs.
+- **Redesigned Home, Visualizers & Campus Messenger:** Compactable Home *Coding Consistency* heatmap, Campus public lounge + 1-on-1 DMs with block enforcement and read receipts, and adaptive Light/Dark studio themes.
 
 ---
 
 ## ⚡ Core Features & Capabilities
 
-### 💻 1. Multi-Language IDE & Mobile Compiler
-- **8 Supported Languages:** Python 3, Java 21, C++, C, JavaScript (Node.js), Go, Ruby, and PHP.
-- **Embedded Execution Engine:** Compile code directly from your smartphone or desktop with instant stdout, stderr, execution duration, and memory utilization statistics.
-- **In-Console AI Auto-Debugger:** When syntax or logic bugs trigger runtime errors, the auto-debugger provides precise diagnostics directly in the console and applies fixes with word-by-word animated compiler injection.
+### 💻 1. 9-Language Online IDE & Zetrox Auto-Debugger
+- **Supported Runtimes:** Python 3, Java, C++, C, Node.js (JavaScript), Go, Ruby, PHP, and SQLite/SQL.
+- **Real-Time Diagnostics:** Instant `stdout`, `stderr`, runtime metrics, quick mobile symbol bar, and Zetrox AI root-cause diagnosis with inline patch suggestions.
 
-### 🔬 2. Real-Time Algorithm Visualizer
-- **Step-by-Step Code Tracing:** Watch variables and memory pointers update in real time as algorithms execute.
-- **Call Stack & Memory Inspection:** Visualize recursion trees, loop state transitions, and memory pointers to understand complex DSA concepts deeply.
+### 👥 2. Collaborative Code Rooms (Chat · Voice · Screen Share)
+- **Live Pair Programming:** WebSocket-synchronized workspaces where desktop web and mobile developers edit, run, and inspect output together in real time.
+- **Voice Lounge & Screen Sharing:** Built-in Voice Lounge with Push-to-Talk audio replay, host moderation controls, desktop frame viewing, and live Mobile IDE screen broadcast.
 
-### 🎓 3. Interactive Learning & Interview Hub
-- **Core Curriculum:** Java, Python, SQL, and Data Structures & Algorithms.
-- **Curated Interview Bank:** Topic-specific questions and technical answers for rapid revision.
-- **Full-Screen Focus Mode:** Distraction-free mobile reading mode with text-to-speech audio companion for listening on the go.
-- **Knowledge Quizzes:** Scored assessments with visual analytics to track topic retention.
+### 🎙️ 3. Voice AI Mock Interviews & Learning Tracks
+- **12 Tracks + Custom Topics:** Speak or type interview answers, get evaluated per turn, and generate actionable scorecards.
+- **Visualizers, Masterclasses & DSA Arena:** Line-by-line PythonTutor memory tracing, 27+ algorithm animations, PDF study textbooks, timed quizzes, and verifiable certificates.
 
-### 📄 4. ATS Interactive Resume Builder
-- **Job-Ready Formatting:** Input education, skills, projects, and certifications into high-converting, ATS-compliant formats.
-- **Dynamic Profile Derivation:** Automatically links with user profile data for immediate preview and export.
+### 📄 4. Enterprise ATS Resume Studio (32 Layouts)
+- **Smart Resume Generation:** 32 single-column/executive templates, PDF text parsing, live job-match & ATS scoring, one-page fitting, and versioned cloud saves.
 
-### 💬 5. Real-Time Collaboration & Streaks
-- **Public Chat & Direct Messages:** Exchange thoughts, ask questions, and collaborate with peers in real time.
-- **Learning Streak & Leaderboards:** Stay accountable with daily activity tracking, challenge completions, and peer rankings.
+### 💬 5. Campus Communication Hub & Streaks
+- **Public & Private Messaging:** Campus public channel + 1-on-1 direct messages with bidirectional blocking, presence heartbeats, leaderboards, and daily coding streaks.
 
 ---
 
-## 📥 How to Install the Android App
+## 📥 How to Install (`Android APK` & `Web PWA`)
 
-1. **Download the APK:**  
-   Click the direct download link: [**`LetsCodeTogether-v1.0.0.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (Size: 67.12 MB).
-2. **Enable Unknown Apps (if prompted):**  
-   Tap the downloaded `.apk` file. If Android prompts you with a security alert, select **Settings** and toggle **"Allow from this source"**.
-3. **Install & Launch:**  
-   Tap **Install**. Once finished, launch **Let's Code Together** and start coding immediately!
+### Android Native APK (`LetsCodeTogether-v2.apk`)
+1. Download [**`LetsCodeTogether-v2.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk) (`66.8 MB`).
+2. Tap the downloaded `.apk` file and allow **"Install unknown apps"** for your browser or file manager if prompted.
+3. Tap **Install** -> open **Let's Code Together** (`v2.0.0`), verify **Cloud Ready** in the top bar, and sign in!
+
+### Install Web App as PWA (Chrome / Edge / Safari)
+1. Open [**`https://lets-code-together.onrender.com`**](https://lets-code-together.onrender.com).
+2. Click your browser's **Install App / Add to Home Screen** prompt (powered by `manifest.json` + service worker) to launch it standalone without browser tabs.
 
 ---
 
 ## 🏗️ System Architecture
 
 ```
-┌─────────────────────────────────────────────────────────────────┐
-│                    User Client Applications                     │
-├────────────────────────────────┬────────────────────────────────┤
-│     Android Native Mobile      │     Responsive Web Portal      │
-│  (React Native / Expo SDK 52)  │    (HTML5 / Tailwind / PWA)    │
-└────────────────┬───────────────┴────────────────┬───────────────┘
-                 │                                │
-                 ▼                                ▼
-┌─────────────────────────────────────────────────────────────────┐
-│               REST API & WebSocket Stomp Broker                 │
-│         (Spring Boot 3.5 • Java 25 • Spring Security 6)        │
-├─────────────────────────────────────────────────────────────────┤
-│  • JWT Authentication Filter    • Multi-Language Code Runner    │
-│  • Course & Topic Engine        • Real-Time Chat & Direct Msg   │
-│  • Quiz Assessment Controller   • ATS Resume Service            │
-└────────────────┬────────────────────────────────┬───────────────┘
-                 │                                │
-                 ▼                                ▼
-┌─────────────────────────────────┐  ┌────────────────────────────┐
-│      Relational Persistence     │  │       Execution Pool       │
-│     (MySQL 8.0 / Hibernate 6)   │  │   (Isolated Code Sandbox)  │
-└─────────────────────────────────┘  └────────────────────────────┘
+┌────────────────────────────────────────────────────────────────────────┐
+│                      Client Applications (v2.0.0)                      │
+├───────────────────────────────────┬────────────────────────────────────┤
+│       Android Native Mobile       │       Responsive Web & PWA         │
+│  React Native 0.88 • Expo SDK 58  │  HTML5 • Tailwind • Monaco Editor  │
+└─────────────────┬─────────────────┴─────────────────┬──────────────────┘
+                  │  HTTPS REST + JWT + WSS           │
+                  ▼                                   ▼
+┌────────────────────────────────────────────────────────────────────────┐
+│           Spring Boot 3.5.14 · Java 17 LTS · Spring Security 6         │
+├────────────────────────────────────────────────────────────────────────┤
+│  • JWT Filter & Rate Limiting     • 9-Language Sandboxed Compiler      │
+│  • Stomp / Raw WebSocket Rooms    • Gemini & Groq AI + Voice Pipeline  │
+│  • Admin Portal v2 & Audit Logs   • ATS Resume Engine & Certificate QA │
+└─────────────────┬───────────────────────────────────┬──────────────────┘
+                  │                                   │
+                  ▼                                   ▼
+┌───────────────────────────────────┐   ┌────────────────────────────────┐
+│   MySQL 8.0 / TiDB (HikariCP)     │   │  Docker Multi-Runtime Sandbox  │
+│   21+ Spring Data JPA Repos       │   │  Py3 · JDK · GCC · Node · Go   │
+└───────────────────────────────────┘   └────────────────────────────────┘
 ```
 
 ---
@@ -107,12 +116,12 @@
 
 | Layer | Technologies |
 |---|---|
-| **Mobile Client** | React Native, Expo SDK 52, Lucide Icons, React Navigation |
-| **Web Frontend** | HTML5, Tailwind CSS, Monaco Code Editor, Chart.js, PWA |
-| **Backend Core** | Spring Boot 3.5, Java 25, Spring Data JPA, Spring Security 6, JJWT |
-| **Execution Sandboxes** | Python 3, OpenJDK 21, GCC (C/C++), Node.js, Go, Ruby, PHP |
-| **Database** | MySQL 8.0, Hibernate 6 ORM, Flyway Migrations |
-| **DevOps & CI/CD** | Docker, Render Cloud, GitHub Actions (Automated Gradle Builds) |
+| **Mobile Client** | React Native `0.88.1`, Expo SDK `58`, React `19.3`, TypeScript, Expo Audio & Speech, WebView |
+| **Web Frontend & PWA** | HTML5, Tailwind CSS, Monaco Editor, Web Speech & Media APIs, Service Worker (`sw.js`) |
+| **Backend Core** | Spring Boot `3.5.14`, Java `17 LTS`, Spring Security 6, JJWT, Spring Data JPA, WebSockets |
+| **Execution Sandboxes** | Python 3, Java 17, GCC C/C++, Node.js, Go, Ruby, PHP, SQLite 3 |
+| **AI & Messaging** | Google Gemini API + Groq API fallback, SMTP / Brevo HTTP Mail, Server-Sent Events |
+| **Database & CI/CD** | MySQL `8.0` / TiDB Serverless, Docker, GitHub Actions (99 tests + automated Android Gradle build) |
 
 ---
 
@@ -133,16 +142,17 @@
 
 > *"During my engineering journey in Computer Science & Engineering (CSE), I noticed a fundamental flaw with many modern coding learning platforms: they are either bloated enterprise suites with overwhelming complexity or fragile, disconnected tools where students constantly juggle between separate editors, terminal windows, video tutorials, and AI helpers.*
 >
-> *I engineered **Let's Code Together** to deliver a unified, zero-friction developer learning ecosystem. Every component — from the multi-threaded code compilation pipeline and Monaco editor integration to the interactive 3D visualizers, live collaborative code rooms, and the autonomous Zetrox AI Mentor — was custom-designed for seamless interactive learning, real-time collaboration, and developer confidence."*
+> *I engineered **Let's Code Together** to deliver a unified, zero-friction developer learning ecosystem — spanning a sandboxed 9-language IDE, real-time collaborative voice code rooms, voice-enabled Zetrox AI interviews, interactive visualizers, and an ATS resume studio on both web and native Android."*
 
 ---
 
 ## 🔗 Project Links
 
-- 📲 **Official Android APK:** [Download v1.0.0](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk)
-- 🌐 **Live Web Portal:** [https://lets-code-together.onrender.com](https://lets-code-together.onrender.com)
+- 📲 **Download Android APK (`v2`):** [LetsCodeTogether-v2.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether-v2.apk)
+- 📦 **Universal Latest APK:** [LetsCodeTogether.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v2/LetsCodeTogether.apk)
+- 🌐 **Live Web Portal (PWA):** [https://lets-code-together.onrender.com](https://lets-code-together.onrender.com)
 - 💻 **Showcase Landing Page:** [https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
-- 📦 **GitHub Releases:** [Showcase Releases v1.0.0](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases)
+- 🏷️ **GitHub Releases (`v2`):** [Showcase Releases v2](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v2)
 
 ---
 
