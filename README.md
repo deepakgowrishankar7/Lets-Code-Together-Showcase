@@ -25,7 +25,7 @@
 
 <br/>
 
-### 📲 [**Android Mobile APK (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) &nbsp;•&nbsp; 📱 [**Web Portal APK (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) &nbsp;•&nbsp; 💻 [**Windows Laptop `.exe` (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) &nbsp;•&nbsp; 🌐 [**Web Browser / PWA**](https://lets-code-together.onrender.com)
+### 📲 [**Android Mobile APK (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) &nbsp;•&nbsp; 📱 [**Web Portal APK (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) &nbsp;•&nbsp; 💻 [**Windows Portable `.exe` (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) &nbsp;•&nbsp; 🛠️ [**Windows Setup `.exe` (`v1.0.0`)**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) &nbsp;•&nbsp; 🌐 [**Web Browser / PWA**](https://lets-code-together.onrender.com)
 
 </div>
 
@@ -35,8 +35,8 @@
 
 | Platform | Package / Entry | Version | Highlights |
 |---|---|---|---|
-| **Android Mobile App (`.apk`)** | [`LetsCodeTogether-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`66.8 MB`) | **`v1.0.0`** *(Android 8.0+)* | Expo SDK 58 · React Native 0.88.1 · Voice Mock Interview · Push-to-Talk Code Rooms · 45s Cloud Wake Resilience |
-| **Android Web Portal (`.apk`)** | [`LetsCodeTogether-Web-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) (`671 KB`) | **`v1.0.0`** *(Android 7.0+)* | Standalone Web Studio (`com.deepak.codetogether.web`) — side-by-side installable desktop-grade Monaco & Visualizer app |
+| **Android Mobile App (`.apk`)** | [`LetsCodeTogether-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`68.3 MB`) | **`v1.0.0`** *(Android 8.0+)* | Stitch UI Redesign (`versionCode 7`) · Adaptive Light/Dark · In-App Popups · Onboarding, Practice & Community · 45s Wake Resilience |
+| **Android Web Portal (`.apk`)** | [`LetsCodeTogether-Web-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) (`671 KB`) | **`v1.0.0`** *(Android 7.0+)* | Standalone Web Studio (`com.deepak.codetogether.web`, `versionCode 7`) — side-by-side Monaco, Java Visual Studio & Guided Labs |
 | **Windows Portable App (`.exe`)** | [`LetsCodeTogether-Windows-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.9 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | Frameless integrated window controls (`Light/Dark` sync), floating borderless icon, first-launch Desktop shortcut prompt & screen share |
 | **Windows Installer (`Setup.exe`)** | [`LetsCodeTogether-Setup-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`115.7 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | One-click Windows installer with Start Menu & Desktop shortcuts automatically configured |
 | **Web Browser & Installable PWA** | [`https://lets-code-together.onrender.com`](https://lets-code-together.onrender.com) | **`v1.0.0`** *(Cross-Platform)* | Instant access in Chrome/Edge/Safari + PWA install on macOS, Linux, Windows & iOS |
@@ -46,11 +46,11 @@
 
 ## ✨ Highlights in `v1.0.0`
 
+- **Stitch Mobile Redesign & Adaptive Themes (`versionCode 7`):** Revamped Home, Learn, Practice, Community, Onboarding, Auth & Profile screens, seamless in-app modal dialogs (`AppDialogHost`), `AvatarBadge`, upcoming course previews, and automatic Light/Dark mode support.
+- **Java Visual Studio & Guided Practical Labs:** Interactive Java Visual Studio (`java-visual-studio.js`), full-screen Practical Lab workbench with custom stdin box, guided step-by-step problem walkthroughs (`lab-question-guides.js`), and split compiler/run timeout hardening (`20s` compile / `12s` run).
 - **Windows Desktop Studio (`.exe`) Polish:** Frameless integrated titlebar (`─ □ ✕`) dynamically synchronized with Dark and Light themes, Antigravity-style floating borderless taskbar emblem icon, and a clean first-launch Windows Desktop shortcut prompt (`desktop-config.json`), alongside Screen Share (`desktopCapturer`) and microphone voice capture.
 - **Hardened Code Rooms + WebRTC TURN/ICE:** Live WebSocket multi-file sync (`/ws/room`), **Room Chat**, **Voice Lounge** (mic state, Push-to-Talk clips, deafen, host mute/unmute), **Screen Sharing** with remote audio sync and peer lock controls, per-peer view-only edit lock banners, room-wide moderation locks, and `/api/room/rtc-config` STUN/TURN relay support for reliable mobile CGNAT traversal.
-- **Java & Python Interview Prep Hubs + Voice AI Interviews:** Expanded interactive Java & Python interview track hubs (`interview.html`), 12 engineering tracks plus custom topics, spoken voice answer transcription via Gemini/Groq, and detailed scorecards.
-- **Cloud Production & Cold-Start Resilience:** Wake-aware 45-second cloud health checker with live `"Waking Cloud..."` progress states, clean suspension/gateway error mapping, and JVM 512 MB container memory tuning (`-XX:MaxRAMPercentage=55.0`).
-- **Admin Control Center & Campus Messenger:** Telemetry overview, paginated user directory with create/edit/inspect/block/password-reset actions, course PDF uploads & waitlist tracking, notification broadcasts, async bulk email campaigns, audit logs, plus Campus Lounge & private DMs.
+- **Java & Python Interview Prep Hubs, AI Mock Interviews & Admin Control:** Expanded interactive Java & Python interview track hubs (`interview.html`), 12 engineering tracks, spoken voice transcription via Gemini/Groq, Admin Control Center (`105` passing backend tests), and Campus Lounge & private DMs.
 
 ---
 
@@ -76,7 +76,7 @@
 
 ## 📥 How to Install (`Mobile APK`, `Web APK`, `Windows .exe` & `PWA`)
 
-### 1. Android Mobile App (`LetsCodeTogether-v1.0.0.apk`, `66.8 MB`)
+### 1. Android Mobile App (`LetsCodeTogether-v1.0.0.apk`, `68.3 MB`)
 1. Download [**`LetsCodeTogether-v1.0.0.apk`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk).
 2. Tap the `.apk` file and allow **"Install unknown apps"** for your browser or file manager if prompted.
 3. Tap **Install** -> open **Let's Code Together** (`v1.0.0`).
@@ -135,7 +135,7 @@
 | **Backend Core** | Spring Boot `3.5.14`, Java `17 LTS`, Spring Security 6, JJWT, Spring Data JPA, WebSockets |
 | **Execution Sandboxes** | Python 3, Java 17, GCC C/C++, Node.js, Go, Ruby, PHP, SQLite 3 |
 | **AI & Messaging** | Google Gemini API + Groq API fallback, SMTP / Brevo HTTP Mail, Server-Sent Events |
-| **Database & CI/CD** | MySQL `8.0` / TiDB Serverless, Docker, GitHub Actions (102 tests + automated Android Gradle & Windows `.exe` builds) |
+| **Database & CI/CD** | MySQL `8.0` / TiDB Serverless, Docker, GitHub Actions (105 tests + automated Android Gradle & Windows `.exe` builds) |
 
 ---
 
@@ -162,7 +162,7 @@
 
 ## 🔗 Project Links
 
-- 📲 **Download Mobile APK (`v1.0.0`):** [LetsCodeTogether-v1.0.0.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`66.8 MB`)
+- 📲 **Download Mobile APK (`v1.0.0`):** [LetsCodeTogether-v1.0.0.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`68.3 MB`)
 - 📱 **Download Web Portal APK (`v1.0.0`):** [LetsCodeTogether-Web-v1.0.0.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) (`671 KB`)
 - 💻 **Download Windows Portable (`.exe`):** [LetsCodeTogether-Windows-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.9 MB`)
 - 🛠️ **Download Windows Installer (`Setup.exe`):** [LetsCodeTogether-Setup-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`115.7 MB`)
