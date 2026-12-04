@@ -37,8 +37,8 @@
 |---|---|---|---|
 | **Android Mobile App (`.apk`)** | [`LetsCodeTogether-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`68.3 MB`) | **`v1.0.0`** *(Android 8.0+)* | Stitch UI Redesign (`versionCode 7`) · Adaptive Light/Dark · In-App Popups · Onboarding, Practice & Community · 45s Wake Resilience |
 | **Android Web Portal (`.apk`)** | [`LetsCodeTogether-Web-v1.0.0.apk`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) (`671 KB`) | **`v1.0.0`** *(Android 7.0+)* | Standalone Web Studio (`com.deepak.codetogether.web`, `versionCode 7`) — side-by-side Monaco, Java Visual Studio & Guided Labs |
-| **Windows Portable App (`.exe`)** | [`LetsCodeTogether-Windows-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.9 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | Frameless integrated window controls (`Light/Dark` sync), floating borderless icon, first-launch Desktop shortcut prompt & screen share |
-| **Windows Installer (`Setup.exe`)** | [`LetsCodeTogether-Setup-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`115.7 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | One-click Windows installer with Start Menu & Desktop shortcuts automatically configured |
+| **Windows Portable App (`.exe`)** | [`LetsCodeTogether-Windows-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.8 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | Minimal Light Installed App Home (zero download clutter), frameless integrated window controls (`Light/Dark` sync), Desktop shortcut prompt & screen share |
+| **Windows Installer (`Setup.exe`)** | [`LetsCodeTogether-Setup-v1.0.0.exe`](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`116.4 MB`) | **`v1.0.0`** *(Win 10/11 x64)* | One-click Windows installer with Start Menu & Desktop shortcuts automatically configured |
 | **Web Browser & Installable PWA** | [`https://lets-code-together.onrender.com`](https://lets-code-together.onrender.com) | **`v1.0.0`** *(Cross-Platform)* | Instant access in Chrome/Edge/Safari + PWA install on macOS, Linux, Windows & iOS |
 | **Public Showcase Site** | [`deepakgowrishankar7.github.io/Lets-Code-Together-Showcase`](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/) | **`v1.0.0`** | Interactive platform overview, direct installers, architecture specs & setup instructions |
 
@@ -87,8 +87,8 @@
 2. Tap **Install** to run the full desktop-grade Monaco workbench & Admin portal natively on Android.
 
 ### 3. Windows Laptop App (`.exe`, Windows 10/11 64-bit)
-- **Portable (Zero install + Desktop Shortcut prompt):** Download [**`LetsCodeTogether-Windows-v1.0.0.exe`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.9 MB`) and double-click to launch directly! On first launch, choose **Create Desktop Shortcut** when prompted.
-- **Setup Installer:** Download [**`LetsCodeTogether-Setup-v1.0.0.exe`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`115.7 MB`).
+- **Portable (Zero install + Desktop Shortcut prompt):** Download [**`LetsCodeTogether-Windows-v1.0.0.exe`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.8 MB`) and double-click to launch directly! On first launch, choose **Create Desktop Shortcut** when prompted.
+- **Setup Installer:** Download [**`LetsCodeTogether-Setup-v1.0.0.exe`**](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`116.4 MB`).
 - *SmartScreen note:* On first launch for direct unsigned builds, click **More info -> Run anyway**.
 
 ### 4. Web Browser / Installable PWA (macOS / Linux / Mobile / Chrome)
@@ -164,8 +164,8 @@
 
 - 📲 **Download Mobile APK (`v1.0.0`):** [LetsCodeTogether-v1.0.0.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-v1.0.0.apk) (`68.3 MB`)
 - 📱 **Download Web Portal APK (`v1.0.0`):** [LetsCodeTogether-Web-v1.0.0.apk](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Web-v1.0.0.apk) (`671 KB`)
-- 💻 **Download Windows Portable (`.exe`):** [LetsCodeTogether-Windows-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.9 MB`)
-- 🛠️ **Download Windows Installer (`Setup.exe`):** [LetsCodeTogether-Setup-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`115.7 MB`)
+- 💻 **Download Windows Portable (`.exe`):** [LetsCodeTogether-Windows-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Windows-v1.0.0.exe) (`105.8 MB`)
+- 🛠️ **Download Windows Installer (`Setup.exe`):** [LetsCodeTogether-Setup-v1.0.0.exe](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/download/v1.0.0/LetsCodeTogether-Setup-v1.0.0.exe) (`116.4 MB`)
 - 🌐 **Live Web Portal (PWA):** [https://lets-code-together.onrender.com](https://lets-code-together.onrender.com)
 - 🖥️ **Showcase Landing Page:** [https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/](https://deepakgowrishankar7.github.io/Lets-Code-Together-Showcase/)
 - 🏷️ **GitHub Releases (`v1.0.0`):** [Showcase Releases v1.0.0](https://github.com/deepakgowrishankar7/Lets-Code-Together-Showcase/releases/tag/v1.0.0)
